@@ -77,15 +77,14 @@ Before deployment or integration, review [the whitepaper's implementation limits
 
 ## V2 repositories
 
-| Repository                                                           | Focus                                                                                   |
-| :------------------------------------------------------------------- | :-------------------------------------------------------------------------------------- |
-| [v2-ttswap-core](https://github.com/ttswap/v2-ttswap-core)           | Solidity market, logarithmic math, shelves, gateways, receipt ledger, and Foundry tests |
-| [v2-ttswap-frontend](https://github.com/ttswap/v2-ttswap-frontend)   | Swap and liquidity interfaces                                                           |
-| [v2-ttswap-indexer](https://github.com/ttswap/v2-ttswap-indexer)     | Rust event indexing and query services                                                  |
-| [v2-ttswap-subgraph](https://github.com/ttswap/v2-ttswap-subgraph)   | The Graph event indexing and analytics                                                  |
-| [v2-ttswap-doc](https://github.com/ttswap/v2-ttswap-doc)             | Documentation and protocol explainers                                                   |
-| [v2-ttswap-security](https://github.com/ttswap/v2-ttswap-security)   | Security research, threat models, and verification specifications                       |
-| [v2-ttswap-marketing](https://github.com/ttswap/v2-ttswap-marketing) | Brand assets, research, and community materials                                         |
+| Repository                                                         | Focus                                                                                   |
+| :----------------------------------------------------------------- | :-------------------------------------------------------------------------------------- |
+| [v2-ttswap-core](https://github.com/ttswap/v2-ttswap-core)         | Solidity market, logarithmic math, shelves, gateways, receipt ledger, and Foundry tests |
+| [v2-ttswap-frontend](https://github.com/ttswap/v2-ttswap-frontend) | Swap and liquidity interfaces                                                           |
+| [v2-ttswap-indexer](https://github.com/ttswap/v2-ttswap-indexer)   | Rust event indexing and query services                                                  |
+| [v2-ttswap-subgraph](https://github.com/ttswap/v2-ttswap-subgraph) | The Graph event indexing and analytics                                                  |
+| [v2-ttswap-doc](https://github.com/ttswap/v2-ttswap-doc)           | Documentation and protocol explainers                                                   |
+
 
 ## Contributing and security
 

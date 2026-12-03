@@ -76,15 +76,14 @@ Value 是内部记账单位。在 `swapGoods` 中，中间 Value 数量直接在
 
 ## V2 仓库导航
 
-| 仓库                                                                 | 主要内容                                                     |
-| :------------------------------------------------------------------- | :----------------------------------------------------------- |
-| [v2-ttswap-core](https://github.com/ttswap/v2-ttswap-core)           | Solidity 市场、对数数学、货架、网关、收据账本及 Foundry 测试 |
-| [v2-ttswap-frontend](https://github.com/ttswap/v2-ttswap-frontend)   | 兑换与流动性操作界面                                         |
-| [v2-ttswap-indexer](https://github.com/ttswap/v2-ttswap-indexer)     | Rust 事件索引与查询服务                                      |
-| [v2-ttswap-subgraph](https://github.com/ttswap/v2-ttswap-subgraph)   | 基于 The Graph 的事件索引与分析                              |
-| [v2-ttswap-doc](https://github.com/ttswap/v2-ttswap-doc)             | 技术文档与协议说明                                           |
-| [v2-ttswap-security](https://github.com/ttswap/v2-ttswap-security)   | 安全研究、威胁模型与验证规范                                 |
-| [v2-ttswap-marketing](https://github.com/ttswap/v2-ttswap-marketing) | 品牌素材、研究与社区资料                                     |
+| 仓库                                                               | 主要内容                                                     |
+| :----------------------------------------------------------------- | :----------------------------------------------------------- |
+| [v2-ttswap-core](https://github.com/ttswap/v2-ttswap-core)         | Solidity 市场、对数数学、货架、网关、收据账本及 Foundry 测试 |
+| [v2-ttswap-frontend](https://github.com/ttswap/v2-ttswap-frontend) | 兑换与流动性操作界面                                         |
+| [v2-ttswap-indexer](https://github.com/ttswap/v2-ttswap-indexer)   | Rust 事件索引与查询服务                                      |
+| [v2-ttswap-subgraph](https://github.com/ttswap/v2-ttswap-subgraph) | 基于 The Graph 的事件索引与分析                              |
+| [v2-ttswap-doc](https://github.com/ttswap/v2-ttswap-doc)           | 技术文档与协议说明                                           |
+
 
 ## 参与贡献与安全报告
 
